@@ -1,0 +1,104 @@
+[2026-06-30 20:10:05] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=aros&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:10:14] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=aros&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:10:22] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=aros&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:10:32] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=aros&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:10:43] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=skincare&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:10:54] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=skincare&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:04] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=skincare&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:12] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=skincare&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:21] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=organizador%20cocina&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:32] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=organizador%20cocina&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:42] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=organizador%20cocina&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:51] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=organizador%20cocina&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:11:59] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=gadget&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:12:08] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=gadget&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:12:17] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=gadget&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:12:28] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=gadget&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:12:38] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=mascotas&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:12:47] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=mascotas&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:12:58] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=mascotas&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:13:07] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=mascotas&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:13:19] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=fitness&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:13:28] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=fitness&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:13:39] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=fitness&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:13:48] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=fitness&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:14:00] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&is_targeted_country=false&media_type=all&q=bebe&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:14:07] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&is_targeted_country=false&media_type=all&q=bebe&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:14:15] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&q=bebe&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[2026-06-30 20:14:25] INFO: Fetched (200) <GET https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&is_targeted_country=false&media_type=all&q=bebe&search_type=keyword_unordered&sort_data[mode]=total_impressions&sort_data[direction]=desc> (referer: https://www.google.com/)
+[accesorios/CL] buscando: aros
+  -> 26 anuncios con fecha detectada
+[accesorios/CO] buscando: aros
+  -> 18 anuncios con fecha detectada
+[accesorios/MX] buscando: aros
+  -> 22 anuncios con fecha detectada
+[accesorios/PE] buscando: aros
+  -> 18 anuncios con fecha detectada
+[belleza/CL] buscando: skincare
+  -> 28 anuncios con fecha detectada
+[belleza/CO] buscando: skincare
+  -> 26 anuncios con fecha detectada
+[belleza/MX] buscando: skincare
+  -> 25 anuncios con fecha detectada
+[belleza/PE] buscando: skincare
+  -> 27 anuncios con fecha detectada
+[hogar/CL] buscando: organizador cocina
+  -> 22 anuncios con fecha detectada
+[hogar/CO] buscando: organizador cocina
+  -> 30 anuncios con fecha detectada
+[hogar/MX] buscando: organizador cocina
+  -> 30 anuncios con fecha detectada
+[hogar/PE] buscando: organizador cocina
+  -> 27 anuncios con fecha detectada
+[gadgets/CL] buscando: gadget
+  -> 27 anuncios con fecha detectada
+[gadgets/CO] buscando: gadget
+  -> 25 anuncios con fecha detectada
+[gadgets/MX] buscando: gadget
+  -> 28 anuncios con fecha detectada
+[gadgets/PE] buscando: gadget
+  -> 27 anuncios con fecha detectada
+[mascotas/CL] buscando: mascotas
+  -> 30 anuncios con fecha detectada
+[mascotas/CO] buscando: mascotas
+  -> 30 anuncios con fecha detectada
+[mascotas/MX] buscando: mascotas
+  -> 26 anuncios con fecha detectada
+[mascotas/PE] buscando: mascotas
+  -> 25 anuncios con fecha detectada
+[fitness/CL] buscando: fitness
+  -> 30 anuncios con fecha detectada
+[fitness/CO] buscando: fitness
+  -> 30 anuncios con fecha detectada
+[fitness/MX] buscando: fitness
+  -> 30 anuncios con fecha detectada
+[fitness/PE] buscando: fitness
+  -> 30 anuncios con fecha detectada
+[bebes/CL] buscando: bebe
+  -> 29 anuncios con fecha detectada
+[bebes/CO] buscando: bebe
+  -> 28 anuncios con fecha detectada
+[bebes/MX] buscando: bebe
+  -> 30 anuncios con fecha detectada
+[bebes/PE] buscando: bebe
+  -> 30 anuncios con fecha detectada
+
+Total anuncios únicos: 554
+Reporte guardado en: D:\Proyectos\Proyecto1\shupapier\scraper\winning_products_report.csv
+
+Top 15 por días activo:
+  1979d | belleza     CL | Noy Skincare              | Now's the perfect time for self-care 🖤 ⠀⠀⠀⠀⠀⠀⠀⠀⠀ If you have
+  1798d | fitness     CO | Fitness Factory Health Club - Somerset | Full service large health club and functional sports trainin
+  1764d | gadgets     CL | TuGadget                  | Tienda de electrónica especializada en Lectores de Libros, G
+  1742d | belleza     CL | MBR Cosmetics USA LLC     | MBR® creates luxury skin care products with revolutionary in
+  1409d | mascotas    MX | SpaPet Expertos En Mascotas | Desde 1988 somos el Spa y barberia con Baño e higienizacion,
+  1241d | gadgets     MX | Sim Sport Gadget          | Looking to improve your sim rig setup? SimSportGadget has yo
+  1116d | belleza     MX | O.R.G Skincare            | If you’re new around here, you may not know why O.R.G’s Mine
+  1096d | gadgets     CL | Gadget Medic Express      | 📲 𝐇𝐞𝐲 Longview - 𝐖𝐞 𝐏𝐚𝐲 𝐂𝐚𝐬𝐡 𝐅𝐨𝐫 𝐏𝐡𝐨𝐧𝐞𝐬 📲 🤝 𝑾𝒆 𝑩𝒖𝒚 𝑵𝑬𝑾, 𝑼𝑺𝑬𝑫
+  1089d | gadgets     CO | Alote Myanmar             | ကုမ္ပဏီတိုက်ရိုက်အလုပ်အကိုင်အခွင့်အလမ်းအသစ်များကို တစ်နေရာထဲ
+   989d | bebes       CL | Tänka Kids                | En Tänka Kids, entendemos lo especiales que son esos primero
+   926d | mascotas    CL | Petbacker.es: alojamiento, peluquería, taxis y paseos para tu mascota | Comparte entre tus amigos para que la comunidad de mascotas 
+   913d | bebes       CL | Tänka Kids                | ¿Se acerca el babyshower y quieres sorprender con un regalo 
+   907d | belleza     PE | Ainhoa Bio - Cosmética Natural | Si no dices nada, ¡ganas! ▷ @ainhoa.bio Síguenos y gana hast
+   888d | mascotas    CO | Agrofacil                 | ¿Deseas cercar tu finca y buscas una alernativa rentable, du
+   876d | fitness     MX | Rogue Fitness Europe      | The Arnold Strongman Classic is fast approaching and it has 
