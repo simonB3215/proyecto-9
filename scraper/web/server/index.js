@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import rateLimit from "express-rate-limit";
 import { readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { execFile, spawn } from "node:child_process";
@@ -90,13 +91,51 @@ const VERIFIABLE_COUNTRIES = new Set(["CL"]);
 
 const PORT = process.env.PORT || 3001;
 const PYTHON_BIN = process.env.PYTHON_BIN || "python";
+const API_KEY = process.env.API_KEY;
+const ALLOWED_ORIGINS = process.env.ALLOWED_ORIGINS
+  ? process.env.ALLOWED_ORIGINS.split(",")
+  : ["http://localhost:3000", "http://localhost:5173"];
 
 const app = express();
-app.use(cors());
+
+app.use(cors({
+  origin: ALLOWED_ORIGINS,
+  credentials: true,
+  optionsSuccessStatus: 200,
+}));
 app.use(express.json());
 
+function authenticateRequest(req, res, next) {
+  if (!API_KEY) {
+    return next();
+  }
+  const authHeader = req.headers.authorization;
+  const token = authHeader?.startsWith("Bearer ") ? authHeader.slice(7) : authHeader;
+
+  if (!token || token !== API_KEY) {
+    return res.status(401).json({ error: "Unauthorized", message: "API key inválida o faltante" });
+  }
+  next();
+}
+
+const scraperLimiter = rateLimit({
+  windowMs: 60 * 60 * 1000,
+  max: 1,
+  message: "Solo se permite 1 ejecución del scraper por hora",
+  standardHeaders: true,
+  legacyHeaders: false,
+});
+
+const searchLimiter = rateLimit({
+  windowMs: 60 * 1000,
+  max: 20,
+  message: "Máximo 20 búsquedas por minuto",
+  standardHeaders: true,
+  legacyHeaders: false,
+});
+
 app.get("/api/health", (_req, res) => {
-  res.json({ ok: true });
+  res.json({ ok: true, timestamp: new Date().toISOString() });
 });
 
 app.get("/api/products", async (_req, res) => {
@@ -126,7 +165,7 @@ app.get("/api/products", async (_req, res) => {
   }
 });
 
-app.get("/api/search-adlibrary", async (req, res) => {
+app.get("/api/search-adlibrary", searchLimiter, async (req, res) => {
   const keyword = (req.query.keyword || "").toString().trim();
   const country = ((req.query.country || "CL").toString().trim() || "CL").toUpperCase();
 
@@ -226,7 +265,7 @@ function runPythonScript(scriptPath, onLine) {
   });
 }
 
-app.post("/api/run-scraper", (_req, res) => {
+app.post("/api/run-scraper", scraperLimiter, authenticateRequest, (_req, res) => {
   if (scraperState.running) {
     return res.status(409).json({ error: "already_running", message: "El scraper ya está corriendo." });
   }
@@ -278,7 +317,7 @@ app.post("/api/run-scraper", (_req, res) => {
   res.status(202).json({ started: true });
 });
 
-app.get("/api/run-scraper/status", (_req, res) => {
+app.get("/api/run-scraper/status", authenticateRequest, (_req, res) => {
   res.json(scraperState);
 });
 

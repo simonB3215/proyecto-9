@@ -1,4 +1,5 @@
 .env
+.env.local
 __pycache__/
 node_modules/
 dropi_catalog_cache.json
